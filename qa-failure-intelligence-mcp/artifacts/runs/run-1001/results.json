@@ -1,0 +1,38 @@
+{
+  "run_id": "run-1001",
+  "pipeline": "sample-playwright-ci",
+  "commit": "a1b2c3d",
+  "tests": [
+    {
+      "name": "test_login_with_valid_credentials",
+      "status": "failed",
+      "duration_ms": 1840,
+      "error": "Expected URL to contain /dashboard, but received /login",
+      "trace_path": "traces/login-trace.zip",
+      "history": [
+        "passed",
+        "failed",
+        "passed",
+        "failed"
+      ]
+    },
+    {
+      "name": "test_user_can_logout",
+      "status": "failed",
+      "duration_ms": 920,
+      "error": "Timeout waiting for logout button",
+      "trace_path": "traces/logout-trace.zip",
+      "history": [
+        "failed",
+        "failed",
+        "failed",
+        "failed"
+      ]
+    },
+    {
+      "name": "test_homepage_loads",
+      "status": "passed",
+      "duration_ms": 610
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "servers": {
+    "qa-failure-intelligence": {
+      "type": "stdio",
+      "command": "${workspaceFolder}\\.venv\\Scripts\\fastmcp.exe",
+      "args": [
+        "run",
+        "${workspaceFolder}\\server.py"
+      ],
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}\\.env"
+    }
+  }
+}
